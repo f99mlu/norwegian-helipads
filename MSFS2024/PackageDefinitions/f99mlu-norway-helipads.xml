@@ -10,9 +10,10 @@
 		<VisibleInStore>false</VisibleInStore>
 		<CanBeReferenced>false</CanBeReferenced>
 	</Flags>
+	<PackageOrderHint>GENERIC_MODELLIB_PATCH</PackageOrderHint>
 	<AssetGroups>
 		<AssetGroup Name="ContentInfo">
-			<Type>ContentInfo</Type>
+			<Type Version="0">ContentInfo</Type>
 			<Flags>
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
@@ -20,20 +21,20 @@
 			<OutputDir>ContentInfo\f99mlu-norway-helipads\</OutputDir>
 		</AssetGroup>
 		<AssetGroup Name="Scenery">
-			<Type>BGL</Type>
+			<Type Version="0">BGL</Type>
 			<Flags>
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
 			<AssetDir>PackageSources\scenery\</AssetDir>
-			<OutputDir>scenery\</OutputDir>
+			<OutputDir>scenery\world\scenery\</OutputDir>
 		</AssetGroup>
 		<AssetGroup Name="modellib">
-			<Type>ModelLib</Type>
+			<Type Version="1">ModelLib</Type>
 			<Flags>
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
 			<AssetDir>PackageSources\f99mlu-norway-helipads-modelLib\</AssetDir>
-			<OutputDir>scenery\</OutputDir>
+			<OutputDir>scenery\f99mlu-norway-helipads\scenery\</OutputDir>
 		</AssetGroup>
 	</AssetGroups>
 </AssetPackage>
